@@ -40,14 +40,14 @@ Astur’s card shows downloads for <code>@astur-mobile/test</code>.
 <!-- astur-downloads:start -->
 | Package | Downloads in the last month |
 | :--- | ---: |
-| [`@astur-mobile/test`](https://www.npmjs.com/package/@astur-mobile/test) | 219 |
-| [`astur-mobile`](https://www.npmjs.com/package/astur-mobile) | 226 |
-| [`create-astur`](https://www.npmjs.com/package/create-astur) | 151 |
-| [`@astur-mobile/cli`](https://www.npmjs.com/package/@astur-mobile/cli) | 236 |
-| [`@astur-mobile/core`](https://www.npmjs.com/package/@astur-mobile/core) | 271 |
-| [`@astur-mobile/android`](https://www.npmjs.com/package/@astur-mobile/android) | 305 |
-| [`@astur-mobile/ios`](https://www.npmjs.com/package/@astur-mobile/ios) | 240 |
-| [`@astur-mobile/protocol`](https://www.npmjs.com/package/@astur-mobile/protocol) | 286 |
+| [`@astur-mobile/test`](https://www.npmjs.com/package/@astur-mobile/test) | 215 |
+| [`astur-mobile`](https://www.npmjs.com/package/astur-mobile) | 222 |
+| [`create-astur`](https://www.npmjs.com/package/create-astur) | 147 |
+| [`@astur-mobile/cli`](https://www.npmjs.com/package/@astur-mobile/cli) | 231 |
+| [`@astur-mobile/core`](https://www.npmjs.com/package/@astur-mobile/core) | 267 |
+| [`@astur-mobile/android`](https://www.npmjs.com/package/@astur-mobile/android) | 300 |
+| [`@astur-mobile/ios`](https://www.npmjs.com/package/@astur-mobile/ios) | 236 |
+| [`@astur-mobile/protocol`](https://www.npmjs.com/package/@astur-mobile/protocol) | 279 |
 <!-- astur-downloads:end -->
 
 </details>
