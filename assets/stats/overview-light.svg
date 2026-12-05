@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="572" height="260" viewBox="-6 0 572 260" role="img" aria-label="GitHub activity and rank"><rect x="1" y="1" width="558" height="246" rx="12" fill="#f6f8fa" stroke="#d8dee4" /><svg width="560" height="218.4" viewBox="0 0 500.0 195.0" fill="none" role="img" aria-labelledby="descId" x="0" y="14.799999999999997">
         <title id="titleId">GitHub activity, Rank: A-</title>
-        <desc id="descId">Total Stars Earned: 289, Total Commits  (last year) : 150, Total PRs: 49, Total Issues: 221, Contributed to (last year): 3</desc>
+        <desc id="descId">Total Stars Earned: 289, Total Commits  (last year) : 330, Total PRs: 57, Total Issues: 221, Contributed to (last year): 3</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -95,7 +95,7 @@
 
     <g data-testid="rank-circle" transform="translate(423.5, 47.5)">
         <circle class="rank-circle-rim" cx="-10" cy="8" r="40" />
-        <circle class="rank-circle" cx="-10" cy="8" r="40" stroke-dashoffset="89.42180622828357" transform="rotate(-90 -10 8)" />
+        <circle class="rank-circle" cx="-10" cy="8" r="40" stroke-dashoffset="75.21974403825273" transform="rotate(-90 -10 8)" />
         <g class="rank-text" transform="translate(-5 5)">
 
         <text x="-5" y="3" alignment-baseline="central" dominant-baseline="central" text-anchor="middle" data-testid="level-rank-icon">
@@ -123,7 +123,7 @@
     </svg>
 
       <text class="stat  bold" x="25" y="12.5">Total Commits (last year):</text>
-      <text class="stat  bold" x="224.01" y="12.5" data-testid="commits">150</text>
+      <text class="stat  bold" x="224.01" y="12.5" data-testid="commits">330</text>
     </g>
   </g><g transform="translate(0, 50)">
     <g class="stagger" style="animation-delay: 750ms" transform="translate(25, 0)">
@@ -133,7 +133,7 @@
     </svg>
 
       <text class="stat  bold" x="25" y="12.5">Total PRs:</text>
-      <text class="stat  bold" x="224.01" y="12.5" data-testid="prs">49</text>
+      <text class="stat  bold" x="224.01" y="12.5" data-testid="prs">57</text>
     </g>
   </g><g transform="translate(0, 75)">
     <g class="stagger" style="animation-delay: 900ms" transform="translate(25, 0)">
